@@ -69,7 +69,7 @@
     "council": "Maribyrnong City Council",
     "lat": -37.784683,
     "lng": 144.854014,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 4
   },
   {
     "id": "ardeer-3022",
@@ -78,7 +78,7 @@
     "council": "Brimbank City Council",
     "lat": -37.795937,
     "lng": 144.793961,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "deer-park-3023",
@@ -87,7 +87,7 @@
     "council": "Brimbank City Council",
     "lat": -37.78272,
     "lng": 144.770641,
-    "numRoomingHouses": 8
+    "numRoomingHouses": 10
   },
   {
     "id": "wyndham-vale-3024",
@@ -96,7 +96,7 @@
     "council": "Wyndham City Council",
     "lat": -37.899873,
     "lng": 144.556552,
-    "numRoomingHouses": 10
+    "numRoomingHouses": 12
   },
   {
     "id": "altona-north-3025",
@@ -132,7 +132,7 @@
     "council": "Hobsons Bay City Council",
     "lat": -37.875066,
     "lng": 144.777165,
-    "numRoomingHouses": 7
+    "numRoomingHouses": 8
   },
   {
     "id": "hoppers-crossing-3029",
@@ -141,7 +141,7 @@
     "council": "Wyndham City Council",
     "lat": -37.837165,
     "lng": 144.705831,
-    "numRoomingHouses": 33
+    "numRoomingHouses": 37
   },
   {
     "id": "flemington-3031",
@@ -219,7 +219,7 @@
     "id": "glenroy-3046",
     "name": "Glenroy",
     "postcode": "3046",
-    "council": "Mildur Rural City Council",
+    "council": "Merri-bek City Council",
     "lat": -37.706578,
     "lng": 144.927968,
     "numRoomingHouses": 4
@@ -252,6 +252,15 @@
     "numRoomingHouses": 10
   },
   {
+    "id": "parkville-3052",
+    "name": "Parkville",
+    "postcode": "3052",
+    "council": "Melbourne City Council",
+    "lat": -37.7801328,
+    "lng": 144.940366,
+    "numRoomingHouses": 1
+  },
+  {
     "id": "carlton-3053",
     "name": "Carlton",
     "postcode": "3053",
@@ -273,7 +282,7 @@
     "id": "brunswick-west-3055",
     "name": "Brunswick West",
     "postcode": "3055",
-    "council": "Mildur Rural City Council",
+    "council": "Merri-bek City Council",
     "lat": -37.763584,
     "lng": 144.942222,
     "numRoomingHouses": 5
@@ -282,25 +291,25 @@
     "id": "brunswick-3056",
     "name": "Brunswick",
     "postcode": "3056",
-    "council": "Mildur Rural City Council",
+    "council": "Merri-bek City Council",
     "lat": -37.766292,
     "lng": 144.960108,
-    "numRoomingHouses": 12
+    "numRoomingHouses": 13
   },
   {
     "id": "brunswick-east-3057",
     "name": "Brunswick East",
     "postcode": "3057",
-    "council": "Mildur Rural City Council",
+    "council": "Merri-bek City Council",
     "lat": -37.770012,
     "lng": 144.97728,
-    "numRoomingHouses": 7
+    "numRoomingHouses": 6
   },
   {
     "id": "coburg-3058",
     "name": "Coburg",
     "postcode": "3058",
-    "council": "Mildur Rural City Council",
+    "council": "Merri-bek City Council",
     "lat": -37.739901,
     "lng": 144.964524,
     "numRoomingHouses": 5
@@ -330,7 +339,7 @@
     "council": "Hume City Council",
     "lat": -37.546522,
     "lng": 144.942199,
-    "numRoomingHouses": 12
+    "numRoomingHouses": 14
   },
   {
     "id": "fitzroy-3065",
@@ -384,7 +393,7 @@
     "council": "Darebin City Council",
     "lat": -37.74247,
     "lng": 145.005702,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 5
   },
   {
     "id": "thomastown-3074",
@@ -393,7 +402,7 @@
     "council": "Whittlesea City Council",
     "lat": -37.684684,
     "lng": 145.006644,
-    "numRoomingHouses": 9
+    "numRoomingHouses": 10
   },
   {
     "id": "lalor-3075",
@@ -411,7 +420,7 @@
     "council": "Whittlesea City Council",
     "lat": -37.643598,
     "lng": 145.022137,
-    "numRoomingHouses": 10
+    "numRoomingHouses": 12
   },
   {
     "id": "alphington-3078",
@@ -447,7 +456,7 @@
     "council": "Whittlesea City Council",
     "lat": -37.664858,
     "lng": 145.065658,
-    "numRoomingHouses": 10
+    "numRoomingHouses": 12
   },
   {
     "id": "bundoora-3083",
@@ -456,7 +465,7 @@
     "council": "Darebin City Council",
     "lat": -37.701346,
     "lng": 145.056223,
-    "numRoomingHouses": 41
+    "numRoomingHouses": 43
   },
   {
     "id": "rosanna-3084",
@@ -555,7 +564,7 @@
     "council": "Whitehorse City Council",
     "lat": -37.851305,
     "lng": 145.101,
-    "numRoomingHouses": 68
+    "numRoomingHouses": 70
   },
   {
     "id": "surrey-hills-3127",
@@ -591,7 +600,7 @@
     "council": "Whitehorse City Council",
     "lat": -37.81805,
     "lng": 145.149653,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 9
   },
   {
     "id": "nunawading-3131",
@@ -600,7 +609,7 @@
     "council": "Whitehorse City Council",
     "lat": -37.817798,
     "lng": 145.174489,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 7
   },
   {
     "id": "mitcham-3132",
@@ -627,7 +636,7 @@
     "council": "Maroondah City Council",
     "lat": -37.796091,
     "lng": 145.232557,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 6
   },
   {
     "id": "ringwood-east-3135",
@@ -636,7 +645,7 @@
     "council": "Maroondah City Council",
     "lat": -37.819594,
     "lng": 145.248209,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 7
   },
   {
     "id": "croydon-3136",
@@ -699,7 +708,7 @@
     "council": "Stonnington City Council",
     "lat": -37.873557,
     "lng": 145.049328,
-    "numRoomingHouses": 23
+    "numRoomingHouses": 25
   },
   {
     "id": "glen-iris-3146",
@@ -717,7 +726,7 @@
     "council": "Monash City Council",
     "lat": -37.882562,
     "lng": 145.090149,
-    "numRoomingHouses": 12
+    "numRoomingHouses": 13
   },
   {
     "id": "mount-waverley-3149",
@@ -726,7 +735,7 @@
     "council": "Monash City Council",
     "lat": -37.880748,
     "lng": 145.128118,
-    "numRoomingHouses": 17
+    "numRoomingHouses": 18
   },
   {
     "id": "glen-waverley-3150",
@@ -735,7 +744,7 @@
     "council": "Monash City Council",
     "lat": -37.876968,
     "lng": 145.170841,
-    "numRoomingHouses": 19
+    "numRoomingHouses": 24
   },
   {
     "id": "burwood-east-3151",
@@ -753,7 +762,7 @@
     "council": "Knox City Council",
     "lat": -37.864951,
     "lng": 145.221695,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 4
   },
   {
     "id": "bayswater-3153",
@@ -816,7 +825,7 @@
     "council": "Glen Eira City Council",
     "lat": -37.922369,
     "lng": 145.059426,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 4
   },
   {
     "id": "oakleigh-east-3166",
@@ -825,7 +834,7 @@
     "council": "Monash City Council",
     "lat": -37.902805,
     "lng": 145.089719,
-    "numRoomingHouses": 27
+    "numRoomingHouses": 30
   },
   {
     "id": "oakleigh-south-3167",
@@ -870,7 +879,7 @@
     "council": "Greater Dandenong City Council",
     "lat": -37.966218,
     "lng": 145.17877,
-    "numRoomingHouses": 32
+    "numRoomingHouses": 34
   },
   {
     "id": "doveton-3177",
@@ -888,7 +897,7 @@
     "council": "Knox City Council",
     "lat": -37.924431,
     "lng": 145.241589,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "knoxfield-3180",
@@ -933,7 +942,7 @@
     "council": "Port Phillip City Council",
     "lat": -37.881414,
     "lng": 144.984034,
-    "numRoomingHouses": 5
+    "numRoomingHouses": 4
   },
   {
     "id": "brighton-3186",
@@ -1023,7 +1032,7 @@
     "council": "Frankston City Council",
     "lat": -38.126458,
     "lng": 145.157574,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 8
   },
   {
     "id": "carrum-downs-3201",
@@ -1032,7 +1041,7 @@
     "council": "Frankston City Council",
     "lat": -38.092874,
     "lng": 145.177905,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "bentleigh-3204",
@@ -1050,7 +1059,7 @@
     "council": "Port Phillip City Council",
     "lat": -37.831693,
     "lng": 144.958176,
-    "numRoomingHouses": 2
+    "numRoomingHouses": 4
   },
   {
     "id": "port-melbourne-3207",
@@ -1068,7 +1077,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.039958,
     "lng": 144.422666,
-    "numRoomingHouses": 5
+    "numRoomingHouses": 7
   },
   {
     "id": "norlane-3214",
@@ -1077,7 +1086,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.084781,
     "lng": 144.352385,
-    "numRoomingHouses": 14
+    "numRoomingHouses": 15
   },
   {
     "id": "hamlyn-heights-3215",
@@ -1095,7 +1104,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.215906,
     "lng": 144.334005,
-    "numRoomingHouses": 126
+    "numRoomingHouses": 122
   },
   {
     "id": "charlemont-3217",
@@ -1104,7 +1113,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.21558906,
     "lng": 144.3683696,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 8
   },
   {
     "id": "geelong-west-3218",
@@ -1122,7 +1131,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.17277,
     "lng": 144.389533,
-    "numRoomingHouses": 2
+    "numRoomingHouses": 4
   },
   {
     "id": "geelong-3220",
@@ -1131,7 +1140,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.157038,
     "lng": 144.34652,
-    "numRoomingHouses": 9
+    "numRoomingHouses": 10
   },
   {
     "id": "curlewis-3222",
@@ -1140,7 +1149,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.209921,
     "lng": 144.572989,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "leopold-3224",
@@ -1149,7 +1158,7 @@
     "council": "Greater Geelong City Council",
     "lat": -38.202905,
     "lng": 144.462401,
-    "numRoomingHouses": 2
+    "numRoomingHouses": 5
   },
   {
     "id": "torquay-3228",
@@ -1164,7 +1173,7 @@
     "id": "warrnambool-3280",
     "name": "Warrnambool",
     "postcode": "3280",
-    "council": "Warrnamboo City Council",
+    "council": "Warrnambool City Council",
     "lat": -38.37884,
     "lng": 142.482889,
     "numRoomingHouses": 4
@@ -1185,7 +1194,7 @@
     "council": "Melton City Council",
     "lat": -37.7332,
     "lng": 144.7041,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "melton-3337",
@@ -1203,7 +1212,16 @@
     "council": "Melton City Council",
     "lat": -37.705529,
     "lng": 144.571033,
-    "numRoomingHouses": 8
+    "numRoomingHouses": 12
+  },
+  {
+    "id": "maddingley-3340",
+    "name": "Maddingley",
+    "postcode": "3340",
+    "council": "Moorabool Shire Council",
+    "lat": -37.6956853,
+    "lng": 144.4124959,
+    "numRoomingHouses": 1
   },
   {
     "id": "ballarat-east-3350",
@@ -1212,7 +1230,7 @@
     "council": "Ballarat City Council",
     "lat": -37.571941,
     "lng": 143.864505,
-    "numRoomingHouses": 19
+    "numRoomingHouses": 21
   },
   {
     "id": "bonshaw-3352",
@@ -1221,7 +1239,7 @@
     "council": "Ballarat City Council",
     "lat": -37.60335408,
     "lng": 143.813696,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 5
   },
   {
     "id": "wendouree-3355",
@@ -1239,7 +1257,7 @@
     "council": "Ballarat City Council",
     "lat": -37.592283,
     "lng": 143.82846,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 5
   },
   {
     "id": "buninyong-3357",
@@ -1257,13 +1275,13 @@
     "council": "Ballarat City Council",
     "lat": -37.58012926,
     "lng": 143.7928013,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 6
   },
   {
     "id": "great-western-3374",
     "name": "Great Western",
     "postcode": "3374",
-    "council": "Northern Grampians Shire Counc Port Phillip City Council",
+    "council": "Northern Grampians Shire Council",
     "lat": -37.231524,
     "lng": 142.956916,
     "numRoomingHouses": 1
@@ -1272,9 +1290,18 @@
     "id": "stawell-3380",
     "name": "Stawell",
     "postcode": "3380",
-    "council": "Northern Grampians Shire Counc Port Phillip City Council",
+    "council": "Northern Grampians Shire Council",
     "lat": -37.0666,
     "lng": 142.771159,
+    "numRoomingHouses": 1
+  },
+  {
+    "id": "diggers-rest-3427",
+    "name": "Diggers Rest",
+    "postcode": "3427",
+    "council": "Melton City Council",
+    "lat": -37.6279628,
+    "lng": 144.7119694,
     "numRoomingHouses": 1
   },
   {
@@ -1284,7 +1311,7 @@
     "council": "Hume City Council",
     "lat": -37.56762,
     "lng": 144.728973,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 8
   },
   {
     "id": "campbells-creek-3451",
@@ -1299,7 +1326,7 @@
     "id": "irymple-3498",
     "name": "Irymple",
     "postcode": "3498",
-    "council": "Mildur Rural City Council",
+    "council": "Mildura Rural City Council",
     "lat": -34.238385,
     "lng": 142.172516,
     "numRoomingHouses": 1
@@ -1308,7 +1335,7 @@
     "id": "mildura-3500",
     "name": "Mildura",
     "postcode": "3500",
-    "council": "Mildur Rural City Council",
+    "council": "Mildura Rural City Council",
     "lat": -34.1931,
     "lng": 142.154161,
     "numRoomingHouses": 3
@@ -1317,7 +1344,7 @@
     "id": "merbein-3505",
     "name": "Merbein",
     "postcode": "3505",
-    "council": "Mildur Rural City Council",
+    "council": "Mildura Rural City Council",
     "lat": -34.180532,
     "lng": 142.004192,
     "numRoomingHouses": 1
@@ -1326,10 +1353,10 @@
     "id": "tol-tol-3549",
     "name": "Tol Tol",
     "postcode": "3549",
-    "council": "Swan Hill Rural Cit Swan Hill Rural City Council",
+    "council": "Swan Hill Rural City Council",
     "lat": -34.766049,
     "lng": 142.820973,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 0
   },
   {
     "id": "flora-hill-3550",
@@ -1371,7 +1398,7 @@
     "id": "swan-hill-3585",
     "name": "Swan Hill",
     "postcode": "3585",
-    "council": "Swan Hill Rural Cit Wangaratta Rural City Council",
+    "council": "Swan Hill Rural City Council",
     "lat": -35.348388,
     "lng": 143.336906,
     "numRoomingHouses": 1
@@ -1392,16 +1419,16 @@
     "council": "Greater Shepparton City Council",
     "lat": -36.380853,
     "lng": 145.403176,
-    "numRoomingHouses": 22
+    "numRoomingHouses": 23
   },
   {
     "id": "seymour-3660",
     "name": "Seymour",
     "postcode": "3660",
-    "council": "Mitchell shire Moira Shire Council",
+    "council": "Mitchell Shire Council",
     "lat": -37.035925,
     "lng": 145.257867,
-    "numRoomingHouses": 3
+    "numRoomingHouses": 4
   },
   {
     "id": "wangaratta-3677",
@@ -1410,7 +1437,7 @@
     "council": "Wangaratta Rural City Council",
     "lat": -36.358017,
     "lng": 146.330564,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 7
   },
   {
     "id": "wodonga-3690",
@@ -1419,7 +1446,7 @@
     "council": "Wodonga City Council",
     "lat": -36.135717,
     "lng": 146.864361,
-    "numRoomingHouses": 12
+    "numRoomingHouses": 13
   },
   {
     "id": "baranduda-3691",
@@ -1446,7 +1473,7 @@
     "council": "Whittlesea City Council",
     "lat": -37.596078,
     "lng": 145.005578,
-    "numRoomingHouses": 2
+    "numRoomingHouses": 3
   },
   {
     "id": "mernda-3754",
@@ -1455,22 +1482,22 @@
     "council": "Whittlesea City Council",
     "lat": -37.593554,
     "lng": 145.112985,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 5
   },
   {
     "id": "wallan-3756",
     "name": "Wallan",
     "postcode": "3756",
-    "council": "Mitchell shire Moira Shire Council",
+    "council": "Mitchell Shire Council",
     "lat": -37.41233,
     "lng": 144.956641,
-    "numRoomingHouses": 1
+    "numRoomingHouses": 2
   },
   {
     "id": "kilmore-3764",
     "name": "Kilmore",
     "postcode": "3764",
-    "council": "Mitchell shire Moira Shire Council",
+    "council": "Mitchell Shire Council",
     "lat": -37.263736,
     "lng": 144.900644,
     "numRoomingHouses": 3
@@ -1491,7 +1518,7 @@
     "council": "Casey City Council",
     "lat": -37.971763,
     "lng": 145.255599,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 5
   },
   {
     "id": "hallam-3803",
@@ -1509,7 +1536,7 @@
     "council": "Casey City Council",
     "lat": -38.037026,
     "lng": 145.304198,
-    "numRoomingHouses": 14
+    "numRoomingHouses": 15
   },
   {
     "id": "berwick-3806",
@@ -1518,7 +1545,7 @@
     "council": "Casey City Council",
     "lat": -38.025018,
     "lng": 145.349488,
-    "numRoomingHouses": 17
+    "numRoomingHouses": 18
   },
   {
     "id": "beaconsfield-3807",
@@ -1563,7 +1590,7 @@
     "council": "Baw Baw Shire Council",
     "lat": -38.207476,
     "lng": 145.922212,
-    "numRoomingHouses": 15
+    "numRoomingHouses": 17
   },
   {
     "id": "trafalgar-3824",
@@ -1590,7 +1617,7 @@
     "council": "Latrobe City Council",
     "lat": -38.245215,
     "lng": 146.424457,
-    "numRoomingHouses": 19
+    "numRoomingHouses": 21
   },
   {
     "id": "churchill-3842",
@@ -1626,7 +1653,7 @@
     "council": "Wellington Shire Council",
     "lat": -38.224191,
     "lng": 147.106181,
-    "numRoomingHouses": 7
+    "numRoomingHouses": 8
   },
   {
     "id": "giffard-west-3851",
@@ -1683,13 +1710,22 @@
     "numRoomingHouses": 1
   },
   {
+    "id": "tyabb-3913",
+    "name": "Tyabb",
+    "postcode": "3913",
+    "council": "Mornington Peninsula Shire Council",
+    "lat": -38.2608717,
+    "lng": 145.167527,
+    "numRoomingHouses": 2
+  },
+  {
     "id": "hastings-3915",
     "name": "Hastings",
     "postcode": "3915",
     "council": "Mornington Peninsula Shire Council",
     "lat": -38.305806,
     "lng": 145.136622,
-    "numRoomingHouses": 6
+    "numRoomingHouses": 7
   },
   {
     "id": "sunset-strip-3922",
@@ -1698,7 +1734,7 @@
     "council": "Bass Coast Shire Council",
     "lat": -38.482182,
     "lng": 145.231974,
-    "numRoomingHouses": 2
+    "numRoomingHouses": 3
   },
   {
     "id": "mount-eliza-3930",
@@ -1734,7 +1770,7 @@
     "council": "Mornington Peninsula Shire Council",
     "lat": -38.42776,
     "lng": 144.900413,
-    "numRoomingHouses": 4
+    "numRoomingHouses": 5
   },
   {
     "id": "rosebud-west-3940",
@@ -1770,7 +1806,7 @@
     "council": "Casey City Council",
     "lat": -38.043995,
     "lng": 145.264296,
-    "numRoomingHouses": 7
+    "numRoomingHouses": 8
   },
   {
     "id": "cranbourne-3977",
@@ -1779,7 +1815,7 @@
     "council": "Casey City Council",
     "lat": -38.135253,
     "lng": 145.268888,
-    "numRoomingHouses": 37
+    "numRoomingHouses": 40
   },
   {
     "id": "clyde-north-3978",
@@ -1788,7 +1824,16 @@
     "council": "Casey City Council",
     "lat": -38.135009,
     "lng": 145.384606,
-    "numRoomingHouses": 12
+    "numRoomingHouses": 17
+  },
+  {
+    "id": "wonthaggi-3995",
+    "name": "Wonthaggi",
+    "postcode": "3995",
+    "council": "Bass Coast Shire Council",
+    "lat": -38.6054304,
+    "lng": 145.5999811,
+    "numRoomingHouses": 1
   },
   {
     "id": "melbourne-8001",

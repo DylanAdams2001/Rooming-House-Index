@@ -1,6 +1,6 @@
 // numRoomingHouses is real, sourced from Consumer Affairs Victoria's public register
-// (registers.consumer.vic.gov.au/rhrsearch/browse, 1968 records, exported 25 Jul 2026 —
-// see lib/data/rooming-house-register-2026-07.json for the full postcode breakdown).
+// (registers.consumer.vic.gov.au/rhrsearch/browse, 2112 records, exported 16 Nov 2026 —
+// see lib/data/rooming-house-register-2026-11.json for the full postcode breakdown).
 // avgRoomRate is still a placeholder pending a real source, except where
 // avgRoomRateVerified is true (manually supplied real figures). There used to
 // be a "Demand Level" (High/Medium/Low) field here too — removed because for
@@ -90,7 +90,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Greater Dandenong City Council",
     avgRoomRate: 380,
     avgRoomRateVerified: true,
-    numRoomingHouses: 89,
+    numRoomingHouses: 90,
     lat: -37.9877,
     lng: 145.2148,
     commentary:
@@ -106,7 +106,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Brimbank City Council",
     avgRoomRate: 344,
     avgRoomRateVerified: true,
-    numRoomingHouses: 24,
+    numRoomingHouses: 25,
     lat: -37.7448,
     lng: 144.7955,
     commentary:
@@ -122,11 +122,11 @@ const curatedSuburbs: Suburb[] = [
     council: "Brimbank City Council",
     avgRoomRate: 305,
     avgRoomRateVerified: true,
-    numRoomingHouses: 5,
+    numRoomingHouses: 6,
     lat: -37.7460824,
     lng: 144.7685623,
     commentary:
-      "Albanvale shares postcode 3021 with St Albans but is a distinct suburb — split out here (reverse-geocoded from the Consumer Affairs Victoria register's postcode-level address list) rather than folded into St Albans' figures.",
+      "Albanvale shares postcode 3021 with St Albans but is a distinct suburb — split out here (using the suburb named on each Consumer Affairs Victoria register entry) rather than folded into St Albans' figures.",
     rentalTrend: rentalTrend(305),
     supplyGrowth: supplyGrowth(3),
   },
@@ -142,7 +142,7 @@ const curatedSuburbs: Suburb[] = [
     lat: -37.7371074,
     lng: 144.8282988,
     commentary:
-      "Kealba shares postcode 3021 with St Albans but is a distinct suburb — split out here (reverse-geocoded from the Consumer Affairs Victoria register's postcode-level address list) rather than folded into St Albans' figures.",
+      "Kealba shares postcode 3021 with St Albans but is a distinct suburb — split out here (using the suburb named on each Consumer Affairs Victoria register entry) rather than folded into St Albans' figures.",
     rentalTrend: rentalTrend(360),
     supplyGrowth: supplyGrowth(1),
   },
@@ -168,7 +168,7 @@ const curatedSuburbs: Suburb[] = [
     state: "VIC",
     council: "Brimbank City Council",
     avgRoomRate: 200,
-    numRoomingHouses: 6,
+    numRoomingHouses: 8,
     lat: -37.7887,
     lng: 144.8321,
     commentary:
@@ -184,11 +184,11 @@ const curatedSuburbs: Suburb[] = [
     council: "Brimbank City Council",
     avgRoomRate: 373,
     avgRoomRateVerified: true,
-    numRoomingHouses: 7,
+    numRoomingHouses: 10,
     lat: -37.7983442,
     lng: 144.8110919,
     commentary:
-      "Sunshine West shares postcode 3020 with Sunshine and Albion but is a distinct suburb — split out here (reverse-geocoded from the Consumer Affairs Victoria register's postcode-level address list) rather than folded into Sunshine's figures.",
+      "Sunshine West shares postcode 3020 with Sunshine and Albion but is a distinct suburb — split out here (using the suburb named on each Consumer Affairs Victoria register entry) rather than folded into Sunshine's figures.",
     rentalTrend: rentalTrend(355),
     supplyGrowth: supplyGrowth(7),
   },
@@ -204,7 +204,7 @@ const curatedSuburbs: Suburb[] = [
     lat: -37.7772274,
     lng: 144.8243926,
     commentary:
-      "Albion shares postcode 3020 with Sunshine and Sunshine West but is a distinct suburb — split out here (reverse-geocoded from the Consumer Affairs Victoria register's postcode-level address list) rather than folded into Sunshine's figures.",
+      "Albion shares postcode 3020 with Sunshine and Sunshine West but is a distinct suburb — split out here (using the suburb named on each Consumer Affairs Victoria register entry) rather than folded into Sunshine's figures.",
     rentalTrend: rentalTrend(345),
     supplyGrowth: supplyGrowth(1),
   },
@@ -216,7 +216,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Hume City Council",
     avgRoomRate: 376,
     avgRoomRateVerified: true,
-    numRoomingHouses: 11,
+    numRoomingHouses: 13,
     lat: -37.682,
     lng: 144.9235,
     commentary:
@@ -231,7 +231,7 @@ const curatedSuburbs: Suburb[] = [
     state: "VIC",
     council: "Monash City Council",
     avgRoomRate: 260,
-    numRoomingHouses: 220,
+    numRoomingHouses: 235,
     lat: -37.9152,
     lng: 145.1145,
     commentary:
@@ -246,7 +246,7 @@ const curatedSuburbs: Suburb[] = [
     state: "VIC",
     council: "Darebin City Council",
     avgRoomRate: 215,
-    numRoomingHouses: 13,
+    numRoomingHouses: 16,
     lat: -37.7182,
     lng: 145.0129,
     commentary:
@@ -262,7 +262,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Frankston City Council",
     avgRoomRate: 400,
     avgRoomRateVerified: true,
-    numRoomingHouses: 107,
+    numRoomingHouses: 106,
     lat: -38.1418,
     lng: 145.1233,
     commentary:
@@ -278,7 +278,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Wyndham City Council",
     avgRoomRate: 359,
     avgRoomRateVerified: true,
-    numRoomingHouses: 32,
+    numRoomingHouses: 37,
     lat: -37.9004,
     lng: 144.662,
     rentalInsights: {
@@ -319,7 +319,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Greater Shepparton City Council",
     avgRoomRate: 345,
     avgRoomRateVerified: true,
-    numRoomingHouses: 22,
+    numRoomingHouses: 23,
     lat: -36.380853,
     lng: 145.403176,
     commentary:
@@ -367,7 +367,7 @@ const curatedSuburbs: Suburb[] = [
     council: "Greater Geelong City Council",
     avgRoomRate: 395,
     avgRoomRateVerified: true,
-    numRoomingHouses: 1,
+    numRoomingHouses: 3,
     lat: -38.1975007,
     lng: 144.357305,
     commentary:
@@ -387,7 +387,7 @@ const curatedSuburbs: Suburb[] = [
     lat: -37.8814419,
     lng: 144.7845482,
     commentary:
-      "Altona Meadows shares postcode 3028 with Laverton but is a distinct suburb — split out here (reverse-geocoded from the Consumer Affairs Victoria register's postcode-level address list) rather than folded into Laverton's figures.",
+      "Altona Meadows shares postcode 3028 with Laverton but is a distinct suburb — split out here (using the suburb named on each Consumer Affairs Victoria register entry) rather than folded into Laverton's figures.",
     rentalTrend: rentalTrend(395),
     supplyGrowth: supplyGrowth(3),
   },
@@ -399,11 +399,11 @@ const curatedSuburbs: Suburb[] = [
     council: "Greater Geelong City Council",
     avgRoomRate: 338,
     avgRoomRateVerified: true,
-    numRoomingHouses: 0,
+    numRoomingHouses: 2,
     lat: -38.074088,
     lng: 144.3586481,
     commentary:
-      "Corio shares postcode 3214 with Norlane but is a distinct suburb — split out here since it now has real verified rent data of its own. No addresses from this suburb have turned up in the CAV register scrape yet.",
+      "Corio shares postcode 3214 with Norlane but is a distinct suburb — split out here since it now has real verified rent data of its own.",
     rentalTrend: rentalTrend(320),
     supplyGrowth: supplyGrowth(2),
   },
@@ -415,11 +415,11 @@ const curatedSuburbs: Suburb[] = [
     council: "City of Greater Bendigo",
     avgRoomRate: 440,
     avgRoomRateVerified: true,
-    numRoomingHouses: 0,
+    numRoomingHouses: 1,
     lat: -36.7750815,
     lng: 144.2543638,
     commentary:
-      "Golden Square is a Bendigo suburb with real verified rent data of its own. No addresses from this suburb have turned up in the CAV register scrape yet.",
+      "Golden Square is a Bendigo suburb with real verified rent data of its own.",
     rentalTrend: rentalTrend(425),
     supplyGrowth: supplyGrowth(1),
   },
@@ -427,7 +427,7 @@ const curatedSuburbs: Suburb[] = [
 
 // The remaining ~200 Victorian suburbs from the CAV register, covering every postcode
 // in the register. name/postcode/council/lat/lng/numRoomingHouses are real (see
-// lib/data/vic-suburbs-extra.json and rooming-house-register-2026-07.json). avgRoomRate
+// lib/data/vic-suburbs-extra.json and rooming-house-register-2026-11.json). avgRoomRate
 // is NOT real — it's a deterministically generated placeholder (stable across
 // reloads, not random) pending verified figures, same as the curated suburbs
 // above before they get real data. avgRoomRateVerified is always false here.
@@ -506,5 +506,5 @@ export const dashboardStats = {
   totalSuburbsTracked: suburbs.length,
   avgGrossYield: "12.4%",
   verifiedSuburbs: suburbs.filter((s) => s.avgRoomRateVerified).length,
-  dataUpdated: "25 Jul 2026",
+  dataUpdated: "16 Nov 2026",
 };
