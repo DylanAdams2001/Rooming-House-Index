@@ -9,10 +9,14 @@ export function AuthModal({
   onClose,
   onAuthenticated,
   initialMode = "signup",
+  signupIntro = "One profile for enquiring about rooms",
 }: {
   onClose: () => void;
   onAuthenticated: (userId: string) => void;
   initialMode?: "login" | "signup";
+  // The line under "Create your account". The default speaks to room seekers;
+  // pages for another audience (e.g. /invest) pass their own.
+  signupIntro?: string;
 }) {
   const [mode, setMode] = useState<"login" | "signup">(initialMode);
   const [closing, setClosing] = useState(false);
@@ -49,7 +53,7 @@ export function AuthModal({
           {mode === "login" ? "Welcome back" : "Create your account"}
         </h2>
         <p className="mb-6 text-center text-sm text-muted">
-          {mode === "login" ? "Log in to continue" : "One profile for enquiring about rooms"}
+          {mode === "login" ? "Log in to continue" : signupIntro}
         </p>
 
         <AuthForm

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Eye, EyeOff, MailCheck } from "lucide-react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
@@ -55,6 +56,7 @@ export function AuthForm({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [showPassword, setShowPassword] = useState(false);
 
   const explicitDestination = redirectTo && redirectTo.startsWith("/") ? redirectTo : null;
 
@@ -162,7 +164,7 @@ export function AuthForm({
         // Email confirmation disabled — user is already signed in.
         await routeAfterAuth(data.user.id);
       } else {
-        setMessage("Check your email to confirm your account, then log in to continue.");
+        setMessage("sent");
       }
     } else {
       const { data, error } = await supabase.auth.signInWithPassword({ email, password });
@@ -177,6 +179,34 @@ export function AuthForm({
 
   const signupHref = redirectTo ? `/signup?redirectTo=${encodeURIComponent(redirectTo)}` : "/signup";
   const loginHref = redirectTo ? `/login?redirectTo=${encodeURIComponent(redirectTo)}` : "/login";
+
+  // Sign-up with email confirmation on: the form has done its job, so replace
+  // it with the one thing left to do instead of leaving it there to be
+  // submitted a second time.
+  if (message) {
+    return (
+      <div className="w-full max-w-sm space-y-4 text-center">
+        <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-linen text-ink">
+          <MailCheck className="h-5 w-5" />
+        </div>
+        <h3 className="font-display text-xl text-ink">Check your email</h3>
+        <p className="text-sm text-body">
+          We&apos;ve sent a confirmation link to <span className="font-medium text-ink">{email}</span>.
+          Open it to confirm your account, then log in.
+        </p>
+        <p className="text-xs text-muted">Not there? Check your spam or promotions folder.</p>
+        {onSwitchMode ? (
+          <Button type="button" variant="outline" className="w-full" onClick={() => { setMessage(null); onSwitchMode(); }}>
+            Log in
+          </Button>
+        ) : (
+          <Button asChild variant="outline" className="w-full">
+            <Link href={loginHref}>Log in</Link>
+          </Button>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div className="w-full max-w-sm space-y-5">
@@ -206,26 +236,44 @@ export function AuthForm({
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@example.com"
+          autoComplete="email"
+          inputMode="email"
         />
       </div>
       <div className="space-y-2">
         <Label htmlFor="password">Password</Label>
-        <Input
-          id="password"
-          type="password"
-          required
-          minLength={6}
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          placeholder="••••••••"
-        />
+        <div className="relative">
+          <Input
+            id="password"
+            type={showPassword ? "text" : "password"}
+            required
+            minLength={6}
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            placeholder={mode === "signup" ? "At least 6 characters" : "Your password"}
+            autoComplete={mode === "signup" ? "new-password" : "current-password"}
+            className="pr-11"
+          />
+          <button
+            type="button"
+            onClick={() => setShowPassword((v) => !v)}
+            aria-label={showPassword ? "Hide password" : "Show password"}
+            aria-pressed={showPassword}
+            className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-muted transition-colors hover:text-ink focus-visible:text-ink focus-visible:outline-none"
+          >
+            {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+          </button>
+        </div>
       </div>
 
-      {error && <p className="text-sm text-red-600">{error}</p>}
-      {message && <p className="text-sm text-body">{message}</p>}
+      {error && (
+        <p role="alert" className="text-sm text-red-600">
+          {error}
+        </p>
+      )}
 
       <Button type="submit" className="w-full" disabled={loading}>
-        {loading ? "Please wait…" : mode === "login" ? "Log in" : "Create account"}
+        {loading ? "Please wait…" : mode === "login" ? "Log in" : "Create free account"}
       </Button>
 
       <p className="text-center text-sm text-muted">

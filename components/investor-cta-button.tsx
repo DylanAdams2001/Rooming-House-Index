@@ -27,7 +27,7 @@ export function InvestorCtaButton({
     if (user) {
       router.push("/account/upgrade");
     } else {
-      router.push(`/signup?redirectTo=${encodeURIComponent("/account/upgrade")}`);
+      router.push(`/signup/investor?redirectTo=${encodeURIComponent("/account/upgrade")}`);
     }
   }
 
