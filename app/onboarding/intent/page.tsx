@@ -5,7 +5,6 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { StepHeader } from "@/components/onboarding/step-header";
 import { appendRedirectTo } from "@/lib/onboarding";
-import { takeSignupIntent } from "@/lib/signup-intent";
 import { Search, TrendingUp } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -27,19 +26,12 @@ function IntentForm() {
         return;
       }
       setUserId(user.id);
-      // Came through /signup/investor, /signup/tenant or the /invest page: the
-      // question is already answered, so answer it for them and move on.
-      const preset = takeSignupIntent();
-      if (preset) {
-        choose(preset, user.id);
-        return;
-      }
       setLoaded(true);
     });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  async function choose(intent: "tenant" | "investor", id: string | null = userId) {
-    if (!id || submitting) return;
+  async function choose(intent: "tenant" | "investor") {
+    if (!userId || submitting) return;
     setSubmitting(intent);
 
     const nextStep = intent === "investor" ? "investor_details" : "photo";
@@ -52,7 +44,7 @@ function IntentForm() {
         // immediately, same as everyone else's account otherwise works.
         ...(intent === "investor" ? { investor_access: "active" } : {}),
       })
-      .eq("id", id);
+      .eq("id", userId);
 
     const nextPath = intent === "investor" ? "/onboarding/investor-details" : "/onboarding/photo";
     router.push(appendRedirectTo(nextPath, redirectTo));
